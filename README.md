@@ -20,6 +20,10 @@ git clone https://github.com/emre-t808/people-agents-and-culture.git
 
 Open a PR if you want to upstream a change. Open an issue if you want to discuss before writing.
 
+## Author
+
+Written by **Emre Tuncbilek**, a people and culture leader who builds, based in London, United Kingdom. More at [emretuncbilek.com](https://emretuncbilek.com) and [LinkedIn](https://www.linkedin.com/in/emretuncbilek).
+
 ## License
 
 Documents in this repo are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You can copy, remix, and redistribute commercially — just credit the original.
